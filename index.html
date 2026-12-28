@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAE cafe lease check: can your cash carry the rent cheques?</title>
+<meta name="description" content="Free check before you sign a cafe or restaurant lease in the UAE. Enter your cash, rent cheques and costs, and see the cash left each month for a year.">
+<link rel="canonical" href="https://p32929.github.io/uae-cafe-lease-check/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0f4c3f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UAE cafe lease check: can your cash carry the rent cheques?">
+<meta property="og:description" content="Free check before you sign. See the cash left each month for a year, and the lowest month.">
+<meta property="og:url" content="https://p32929.github.io/uae-cafe-lease-check/">
+<meta property="og:image" content="https://p32929.github.io/uae-cafe-lease-check/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UAE cafe lease check, with a bar chart of cash left each month">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f4c3f'/%3E%3Cpath d='M7 8h4v16H7zM14 13h4v11h-4zM21 18h4v6h-4z' fill='%23fff'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#17211e;--soft:#53605b;--line:#cfd8d4;--green:#0f4c3f;--tint:#eef4f1;--red:#a8261c}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:#fff;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding-top:40px}
+h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;max-width:17ch;text-wrap:balance}
+h2{font-size:1.55rem;line-height:1.2;letter-spacing:-.01em;margin:56px 0 12px}
+h3{font-size:1.08rem;margin:28px 0 6px}
+p,ul{margin:0 0 14px;max-width:66ch}
+ul{padding-left:20px}
+li{margin-bottom:10px}
+a{color:var(--green);text-underline-offset:3px}
+.src{font-size:.86rem;color:var(--soft)}
+.src a{color:inherit}
+form{margin-top:28px;padding:22px 20px 24px;background:var(--tint);border-radius:14px}
+.grid{display:grid;gap:18px 28px}
+label{display:block;font-weight:600}
+.hint{display:block;font-size:.88rem;line-height:1.4;color:var(--soft);margin:2px 0 6px}
+input,select{width:100%;height:48px;padding:0 12px;font:inherit;color:inherit;background:#fff;border:1px solid #7f8d87;border-radius:8px}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #2f8f78;outline-offset:2px}
+[aria-invalid=true]{border:2px solid var(--red)}
+.err{color:var(--red);font-size:.9rem;font-weight:600;line-height:1.4;margin:6px 0 0}
+.err:empty{display:none}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+button{min-height:48px;padding:0 22px;font:inherit;font-weight:600;border-radius:8px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer;touch-action:manipulation}
+button.second{background:transparent;color:var(--green)}
+#status{font-weight:600;margin:16px 0 0}
+#status:empty{display:none}
+#status.bad{color:var(--red)}
+#result{margin-top:32px}
+#answer{font-size:1.45rem;line-height:1.3;font-weight:650;margin:0 0 12px;max-width:34ch}
+#answer.bad{color:var(--red)}
+svg{display:block;width:100%;height:auto;margin:18px 0 8px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.95rem}
+caption{text-align:left;color:var(--soft);font-size:.9rem;padding-bottom:8px}
+th,td{padding:8px 6px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+tbody th{font-weight:500}
+tr.low th,tr.low td{background:#fbeeda;font-weight:700}
+td.neg{color:var(--red)}
+.offer{margin-top:56px;padding:24px 20px;border:2px solid var(--green);border-radius:14px}
+.offer h2{margin-top:0}
+.buy{display:inline-block;margin:4px 0 14px;padding:12px 22px;border-radius:8px;background:var(--green);color:#fff;font-weight:600;text-decoration:none}
+footer{padding-top:32px;padding-bottom:48px;color:var(--soft);font-size:.9rem}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr;row-gap:0}.grid>div{display:grid;grid-template-rows:subgrid;grid-row:span 4;margin-bottom:18px}form{padding:28px}.offer{padding:32px}header{padding-top:64px}}
+thead th{white-space:normal;vertical-align:bottom}
+@media(max-width:480px){table{font-size:.86rem}th,td{padding:8px 4px}.stage{display:none}}
+@media(max-width:360px){table{font-size:.78rem}th,td{padding:8px 2px}header,main,footer{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header>
+<h1>Can your cash carry this cafe lease?</h1>
+<p>A free, rough check for a new cafe or restaurant in the UAE, before you sign. It shows the cash you have left each month for a year, and the month when it is lowest.</p>
+<p>Your numbers stay in your browser. Nothing is sent or saved.</p>
+</header>
+<main>
+<noscript><p><strong>The check needs JavaScript, and it is off in your browser. The text below works without it.</strong></p></noscript>
+<form id="form" novalidate autocomplete="off">
+<div class="grid">
+<div><label for="cash">Cash you have now (AED)</label><span class="hint" id="cash-h">Only money you can really spend on this cafe.</span><input id="cash" inputmode="decimal" aria-describedby="cash-h cash-e"><p class="err" id="cash-e"></p></div>
+<div><label for="sign">Costs on signing day, without rent (AED)</label><span class="hint" id="sign-h">Deposit, agent, lease registration.</span><input id="sign" inputmode="decimal" aria-describedby="sign-h sign-e"><p class="err" id="sign-e"></p></div>
+<div><label for="rent">Rent for 12 months (AED)</label><span class="hint" id="rent-h">The full year. Add 5% VAT if the landlord charges it.</span><input id="rent" inputmode="decimal" aria-describedby="rent-h rent-e"><p class="err" id="rent-e"></p></div>
+<div><label for="cheques">Number of rent cheques a year</label><span class="hint" id="cheques-h">The first is paid on signing day, the others evenly over the year.</span><select id="cheques" aria-describedby="cheques-h cheques-e"><option value="">Choose</option><option>1</option><option>2</option><option>3</option><option>4</option><option>6</option><option>12</option></select><p class="err" id="cheques-e"></p></div>
+<div><label for="build">Months of building before opening</label><span class="hint" id="build-h">From signing to the first guest, with the wait for permits. 0 to 12.</span><input id="build" inputmode="numeric" aria-describedby="build-h build-e"><p class="err" id="build-e"></p></div>
+<div><label for="open">Costs before opening, in total (AED)</label><span class="hint" id="open-h">Fit-out, equipment, licence, permits, visas, first stock.</span><input id="open" inputmode="decimal" aria-describedby="open-h open-e"><p class="err" id="open-e"></p></div>
+<div><label for="shut">Monthly costs before opening (AED)</label><span class="hint" id="shut-h">Staff you pay while you build, power, internet. Not rent. 0 if none.</span><input id="shut" inputmode="decimal" aria-describedby="shut-h shut-e"><p class="err" id="shut-e"></p></div>
+<div><label for="run">Monthly costs once open (AED)</label><span class="hint" id="run-h">Staff, food and drinks, power, delivery app and card fees, your own pay. Not rent. If you will be VAT registered, add the VAT you expect to pay the tax authority.</span><input id="run" inputmode="decimal" aria-describedby="run-h run-e"><p class="err" id="run-e"></p></div>
+<div><label for="sales">Money from guests per month (AED)</label><span class="hint" id="sales-h">Guests a day × average bill × open days. Be careful here: a new cafe often starts slowly.</span><input id="sales" inputmode="decimal" aria-describedby="sales-h sales-e"><p class="err" id="sales-e"></p></div>
+</div>
+<div class="buttons"><button type="submit">Show my cash by month</button><button type="button" class="second" id="example">Fill in a made-up cafe</button></div>
+<p id="status" role="status"></p>
+</form>
+<section id="result" hidden tabindex="-1" aria-labelledby="answer">
+<p id="answer"></p>
+<ul id="notes"></ul>
+<div id="chart" aria-hidden="true"></div>
+<div class="wrap"><table>
+<caption>All amounts in AED, at the end of each month. Month 0 is signing day.</caption>
+<thead><tr><th scope="col">Month</th><th scope="col">In</th><th scope="col">Rent</th><th scope="col">Other costs</th><th scope="col">Cash left</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div>
+</section>
+
+<h2>What this check leaves out</h2>
+<ul>
+<li>It spreads the costs before opening evenly over the building months. Real bills can come earlier.</li>
+<li>Every open month gets the same sales and the same costs. A slow start or a quiet summer is not in it. Try it again with lower sales.</li>
+<li>It looks at the end of each month. Inside a month your cash can be lower.</li>
+<li>It does not work out VAT returns, rent-free months, loans or corporate tax, and it does not read your contract.</li>
+</ul>
+
+<h2>What to ask before you sign</h2>
+<p>Get the answers in writing. Rules differ between emirates and free zones; where a rule below is for Dubai only, it says so.</p>
+<h3>The rent and the cheques</h3>
+<ul>
+<li>Is VAT included in the rent? Leases of commercial property are taxed at 5%. <span class="src">Source: <a href="https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/">UAE Ministry of Finance</a></span></li>
+<li>How many cheques, and on which dates? Can the first one wait until the building work ends?</li>
+<li>Are there rent-free months for the fit-out, and are they written in the lease?</li>
+<li>What will the rent be in year 2? Is there a service charge or a cooling bill on top?</li>
+<li>In Dubai, a side that wants to change the terms at renewal must tell the other at least 90 days before the lease ends, unless you agreed something else. Which notice does your lease say? <span class="src">Source: <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2009/Law%20No.%20%2833%29%20of%202008%20Amending%20Law%20No.%20%2826%29%20of%202007.pdf">Dubai Law 33 of 2008, article 14</a></span></li>
+</ul>
+<h3>The place itself</h3>
+<ul>
+<li>Is a cafe or restaurant allowed in this unit, and has there been one before?</li>
+<li>Is there enough power, water and drainage, and a way out for kitchen smoke? If not, who pays for it?</li>
+<li>In Dubai, the food control department must approve the layout before you build or renovate a food business. Can the lease wait for that approval, or can you leave if it is refused? <span class="src">Source: <a href="https://dmpmedia.dm.gov.ae/uploads/2024/10/Food-Code-2013-English.pdf">Dubai Municipality Food Code 2013, 2.2</a></span></li>
+<li>Is the food area big enough? A Dubai Municipality list from 2020 gives a minimum of 150 sq ft for a coffee shop and 200 sq ft for a cafeteria, and says more may be needed. Ask for today’s number. <span class="src">Source: <a href="https://dmpmedia.dm.gov.ae/uploads/2020/11/Food-Establishment-Requirements-Based-on-Activity-.pdf">Dubai Municipality list</a></span></li>
+</ul>
+<h3>If it ends</h3>
+<ul>
+<li>Who keeps the fit-out? In Dubai you may not take out the improvements you made when you leave, unless you agreed otherwise. <span class="src">Source: <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20%2826%29%20of%202007.pdf">Dubai Law 26 of 2007, article 23</a></span></li>
+<li>Can you leave early, and what does it cost? Can you pass the lease to a buyer?</li>
+<li>How much notice do you get if the landlord wants the place back? A new Dubai law, announced on 25 December 2026, says at least three months with reasons, unless you agreed otherwise. It starts when it is published in the Official Gazette; ask if it already applies. <span class="src">Source: <a href="https://www.wam.ae/en/article/c3xhb3c-mohammed-bin-rashid-issues-two-laws-rental">Emirates News Agency (WAM)</a></span></li>
+<li>Will the lease and every side paper be registered? Under the same new Dubai law, nobody can claim money from a lease that is not registered. <span class="src">Source: <a href="https://www.wam.ae/en/article/c3xhb3c-mohammed-bin-rashid-issues-two-laws-rental">Emirates News Agency (WAM)</a></span></li>
+</ul>
+
+<h2>What you pay before the first guest</h2>
+<ul>
+<li><strong>On signing day:</strong> the first rent cheque, the deposit and the agent.</li>
+<li><strong>Lease registration.</strong> In Dubai this is Ejari: AED 177.75 in the Dubai REST app or on the Land Department’s website, AED 220 at a trustee centre. <span class="src">Source: <a href="https://dubailand.gov.ae/en/eservices/register-renew-tenancy-contract/">Dubai Land Department</a></span></li>
+<li><strong>Fit-out and equipment:</strong> often the biggest cost. Get two or three quotes for this unit, and ask if VAT is in the price.</li>
+<li><strong>Trade licence, food permit, civil defence:</strong> ask each office for today’s fee and how long it takes. Each month of waiting is a month of rent without guests.</li>
+<li><strong>Staff:</strong> visas, training and wages before you open.</li>
+<li><strong>First stock,</strong> and deposits for power, water and internet.</li>
+<li><strong>VAT registration.</strong> You must register when your taxable sales and imports go above AED 375,000 in 12 months, or will in the next 30 days. You may register from AED 187,500, and your costs count for that too. A registered business may claim back the VAT it paid on its costs. <span class="src">Sources: <a href="https://tax.gov.ae/en/services/vat.registration.aspx">Federal Tax Authority</a>, <a href="https://mof.gov.ae/en/public-finance/tax/value-added-tax-vat/">Ministry of Finance</a></span></li>
+</ul>
+<p class="src">All sources opened on 28 December 2026. Fees and rules change, so check them again before you pay.</p>
+
+<section class="offer" aria-labelledby="offer">
+<h2 id="offer">Need the detailed version?</h2>
+<p>I made this page, and I also sell a workbook for the same decision. It covers two years and adds real cheque dates, VAT, rent-free months, the rent rise in year 2, each staff role and cost line, a slow start, and how many guests a day you need.</p>
+<p><a class="buy" href="https://p32929.gumroad.com/l/uae-cafe-lease-check">See the workbook ($19)</a></p>
+<p class="src">It is an .xlsx file, tested in Google Sheets and not in Microsoft Excel. You do not need it to use this page.</p>
+</section>
+</main>
+<footer>
+<p><strong>Planning aid, not financial or legal advice.</strong> It does not promise a profit. Made by Fayaz, with the help of AI tools. <a href="https://github.com/p32929/uae-cafe-lease-check">Code and tests on GitHub</a>.</p>
+</footer>
+<script src="calc.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
